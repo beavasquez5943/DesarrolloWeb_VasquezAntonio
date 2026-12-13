@@ -1,20 +1,295 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <meta name="description" content="Sitio web de un emprendimiento de comida rápida">
+    <title>Sabor Express | Comida Rápida</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #b83227;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #292929;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc66;
+        }
+
+        main {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #b83227;
+            margin-bottom: 15px;
+        }
+
+        .imagen {
+            width: 100%;
+            max-width: 550px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 650px;
+            height: 350px;
+            display: block;
+            margin: 20px auto;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .contacto a {
+            color: #b83227;
+        }
+
+        footer {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+
+            main {
+                width: 95%;
+            }
+
+            iframe {
+                height: 220px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Desarrollo Web</h1>
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Sabor Express</h1>
+        <p>El mejor sabor en cada bocado</p>
+    </header>
 
-    <h2>
-        Sistema de Gestión de Ventas para administrar
-        productos, clientes y pedidos de un emprendimiento.
-    </h2>
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Quiénes Somos</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <h3>Desarrollado por: Antonio Vásquez</h3>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio">
+            <h2>Bienvenidos a Sabor Express</h2>
+
+            <p>
+                Somos un emprendimiento dedicado a ofrecer comida rápida
+                de excelente sabor y calidad. Nuestro objetivo es brindar
+                una experiencia agradable a nuestros clientes mediante
+                productos deliciosos, atención amable y precios accesibles.
+            </p>
+
+            <img src="img/comida.jpg"
+                 alt="Variedad de comida rápida"
+                 class="imagen">
+        </section>
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="nosotros">
+            <h2>Quiénes Somos</h2>
+
+            <article>
+                <p>
+                    Sabor Express es un emprendimiento gastronómico dedicado
+                    a la preparación y comercialización de alimentos de comida
+                    rápida. Nuestro proyecto nace con la finalidad de ofrecer
+                    productos deliciosos, preparados con dedicación,
+                    responsabilidad y atención a las necesidades de nuestros
+                    clientes.
+                </p>
+
+                <p>
+                    Nos especializamos en la elaboración de salchipapas,
+                    hamburguesas, hot dogs y lasañas, utilizando ingredientes
+                    seleccionados para garantizar una experiencia agradable
+                    en cada pedido. Buscamos diferenciarnos mediante la calidad
+                    de nuestros productos, la variedad de nuestro menú y el
+                    servicio personalizado.
+                </p>
+
+                <p>
+                    Nuestra misión es satisfacer los gustos de nuestros
+                    consumidores ofreciendo alimentos a precios accesibles
+                    y un servicio eficiente. A futuro, buscamos fortalecer
+                    nuestro emprendimiento, ampliar nuestra variedad de
+                    productos y llegar a nuevos clientes mediante herramientas
+                    digitales y plataformas web.
+                </p>
+            </article>
+
+            <img src="img/comida.jpg"
+                 alt="Preparación de alimentos de Sabor Express"
+                 class="imagen">
+        </section>
+
+        <!-- SECCIÓN PRODUCTOS -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+
+            <p>Conoce algunas de nuestras especialidades:</p>
+
+            <ul>
+                <li>Salchipapas tradicionales y especiales.</li>
+                <li>Hamburguesas con ingredientes frescos.</li>
+                <li>Hot dogs con diferentes acompañamientos.</li>
+                <li>Lasañas preparadas con una deliciosa receta.</li>
+                <li>Combos especiales para compartir.</li>
+            </ul>
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+        <aside>
+            <h2>Promociones y Horarios</h2>
+
+            <p>
+                ¡Visítanos y disfruta de nuestras promociones especiales!
+            </p>
+
+            <p><strong>Horario de atención:</strong></p>
+
+            <ul>
+                <li>Lunes a viernes: 16:00 a 22:00.</li>
+                <li>Sábados y domingos: 15:00 a 23:00.</li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN VIDEO -->
+        <section>
+            <h2>Conoce más sobre la comida rápida</h2>
+
+            <p>
+                Compartimos un video relacionado con la preparación
+                y elaboración de alimentos.
+            </p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Video relacionado con comida rápida"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="contacto">
+            <h2>Contáctanos</h2>
+
+            <p><strong>Correo electrónico:</strong>
+                <a href="mailto:antonivz-333@hotmail.com">
+                    antonivz-333@hotmail.com
+                </a>
+            </p>
+
+            <p><strong>Teléfono:</strong>
+                <a href="tel:+593998629026">
+                    0998629026
+                </a>
+            </p>
+
+            <p><strong>Dirección:</strong> Los Globos y Francisco Cueto, Cuenca, Ecuador.</p>
+
+            <p><strong>Redes sociales:</strong></p>
+
+            <ul>
+                <li>
+                    <a href="https://www.facebook.com/"
+                       target="_blank">
+                        Facebook
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/"
+                       target="_blank">
+                        Instagram
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.tiktok.com/"
+                       target="_blank">
+                        TikTok
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Estudiante: Bernardo Antonio Vasquez Maza</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+        <p>Proyecto Integrador U1 - Semana 3</p>
+        <p>&copy; 2026 Sabor Express. Todos los derechos reservados.</p>
+    </footer>
 
 </body>
 </html>
